@@ -1,0 +1,144 @@
+{
+  "niches": [
+    {
+      "id": "watercolor-flowers",
+      "name": "Watercolor Flowers",
+      "description": "Delicate watercolor floral clip art",
+      "prompts": [
+        "watercolor {flower} clipart, transparent background, isolated, soft pastel colors, hand-painted style, high resolution",
+        "watercolor floral bouquet with {flower}, clipart, transparent background, delicate brush strokes, botanical illustration",
+        "single {flower} watercolor painting, clipart style, no background, soft edges, artistic"
+      ],
+      "variants": ["rose", "peony", "dahlia", "sunflower", "lavender", "tulip", "cherry blossom", "magnolia", "poppy", "wildflower"],
+      "etsy_tags": ["watercolor flowers", "floral clipart", "watercolor clipart", "flower png", "botanical clipart", "wedding flowers", "floral elements", "watercolor bouquet", "flower illustration", "digital flowers", "scrapbook flowers", "planner stickers", "card making"],
+      "price_range": "$4.99-$7.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "kawaii-animals",
+      "name": "Kawaii Animals",
+      "description": "Cute kawaii-style animal clip art",
+      "prompts": [
+        "kawaii {animal} clipart, cute cartoon style, big eyes, chibi, transparent background, pastel colors, adorable",
+        "cute baby {animal} sticker design, kawaii style, flat illustration, transparent background, soft colors",
+        "chibi {animal} holding a heart, kawaii clipart, transparent background, cute expression, round body"
+      ],
+      "variants": ["cat", "dog", "bunny", "bear", "panda", "fox", "penguin", "unicorn", "koala", "owl"],
+      "etsy_tags": ["kawaii clipart", "cute animals", "kawaii animals", "chibi clipart", "cute png", "sticker design", "planner clipart", "kawaii stickers", "baby animals", "nursery clipart", "cute illustration", "cartoon animals", "kids clipart"],
+      "price_range": "$3.99-$6.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "vintage-botanical",
+      "name": "Vintage Botanical",
+      "description": "Classical botanical illustration style",
+      "prompts": [
+        "vintage botanical illustration of {plant}, scientific drawing style, clipart, transparent background, detailed, antique",
+        "antique botanical print of {plant}, engraving style, detailed leaves and stems, clipart, transparent background",
+        "Victorian botanical illustration {plant}, hand-drawn style, sepia tones, clipart, transparent background"
+      ],
+      "variants": ["fern", "eucalyptus", "olive branch", "ivy", "monstera", "herb bundle", "mushroom", "succulent", "wildflower", "berry branch"],
+      "etsy_tags": ["vintage botanical", "botanical clipart", "antique illustration", "botanical print", "vintage flowers", "herbarium", "plant illustration", "scientific drawing", "nature clipart", "garden clipart", "vintage png", "botanical art", "floral vintage"],
+      "price_range": "$4.99-$8.99",
+      "bundle_size": 25
+    },
+    {
+      "id": "boho-celestial",
+      "name": "Boho Celestial",
+      "description": "Bohemian celestial and mystical elements",
+      "prompts": [
+        "boho celestial {element} clipart, mystical, gold and navy, transparent background, hand-drawn style, bohemian",
+        "mystical {element} illustration, boho style, celestial clipart, transparent background, gold line art",
+        "bohemian {element} design, celestial theme, clipart, transparent background, ethereal, minimalist line art"
+      ],
+      "variants": ["crescent moon", "sun and moon", "stars constellation", "crystal", "evil eye", "dreamcatcher", "moth", "snake", "celestial hands", "zodiac wheel"],
+      "etsy_tags": ["boho clipart", "celestial clipart", "mystical png", "moon clipart", "bohemian design", "witchy clipart", "celestial elements", "boho wedding", "mystical illustration", "spiritual clipart", "astrology", "moon phases", "cosmic"],
+      "price_range": "$4.99-$7.99",
+      "bundle_size": 25
+    },
+    {
+      "id": "farmhouse-rustic",
+      "name": "Farmhouse Rustic",
+      "description": "Country farmhouse and rustic elements",
+      "prompts": [
+        "rustic farmhouse {element} clipart, hand-drawn, country style, transparent background, vintage texture",
+        "country farm {element} illustration, rustic clipart, chalk-style, transparent background, cottage core",
+        "farmhouse style {element}, rustic design element, clipart, transparent background, weathered wood texture"
+      ],
+      "variants": ["barn", "mason jar", "windmill", "cotton flower", "wheat sheaf", "rooster", "sunflower", "wooden sign", "vintage truck", "wreath"],
+      "etsy_tags": ["farmhouse clipart", "rustic png", "country clipart", "farm elements", "rustic wedding", "cottage core", "barn clipart", "country design", "vintage farm", "homestead", "rustic elements", "farmhouse decor", "southern charm"],
+      "price_range": "$3.99-$6.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "pastel-rainbow",
+      "name": "Pastel Rainbow",
+      "description": "Soft pastel rainbow-themed elements",
+      "prompts": [
+        "pastel rainbow {element} clipart, soft colors, cute design, transparent background, playful illustration",
+        "rainbow colored {element}, pastel tones, kawaii style clipart, transparent background, cheerful",
+        "soft pastel {element} with rainbow, clipart design, transparent background, nursery art style"
+      ],
+      "variants": ["rainbow arc", "cloud", "hot air balloon", "butterfly", "ice cream", "cupcake", "balloon bunch", "heart", "star", "unicorn"],
+      "etsy_tags": ["pastel clipart", "rainbow png", "nursery clipart", "baby shower", "pastel rainbow", "kids clipart", "cute rainbow", "party clipart", "birthday design", "playful illustration", "soft colors", "rainbow elements", "cheerful"],
+      "price_range": "$3.99-$5.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "tropical-summer",
+      "name": "Tropical Summer",
+      "description": "Vibrant tropical and summer elements",
+      "prompts": [
+        "tropical {element} clipart, vibrant colors, summer vibes, transparent background, bold illustration",
+        "summer tropical {element}, bright watercolor style, clipart, transparent background, beach theme",
+        "exotic {element} illustration, tropical clipart, transparent background, lush colors, paradise theme"
+      ],
+      "variants": ["palm leaf", "flamingo", "pineapple", "hibiscus", "toucan", "coconut drink", "surfboard", "sea turtle", "tropical fish", "plumeria"],
+      "etsy_tags": ["tropical clipart", "summer png", "beach clipart", "tropical flowers", "flamingo", "paradise", "summer design", "tropical elements", "beach party", "Hawaiian", "exotic clipart", "vacation", "aloha"],
+      "price_range": "$3.99-$6.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "christmas-holiday",
+      "name": "Christmas Holiday",
+      "description": "Festive Christmas and winter holiday elements",
+      "prompts": [
+        "Christmas {element} clipart, festive, red and green, transparent background, hand-drawn illustration",
+        "holiday {element} watercolor clipart, Christmas theme, transparent background, cozy winter style",
+        "festive {element} design, Christmas clipart, transparent background, traditional holiday colors"
+      ],
+      "variants": ["ornament", "wreath", "candy cane", "gingerbread", "snowflake", "Christmas tree", "holly berry", "present box", "stocking", "reindeer"],
+      "etsy_tags": ["Christmas clipart", "holiday png", "festive elements", "winter clipart", "Christmas design", "holiday illustration", "Xmas clipart", "seasonal design", "Christmas crafts", "holiday decor", "winter elements", "Santa", "Noel"],
+      "price_range": "$4.99-$7.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "back-to-school",
+      "name": "Back to School",
+      "description": "Education and school-themed elements",
+      "prompts": [
+        "back to school {element} clipart, colorful, fun education theme, transparent background, flat illustration",
+        "school supply {element} clipart, bright colors, cartoon style, transparent background, educational",
+        "cute {element} for classroom, school clipart, transparent background, playful design, teacher resource"
+      ],
+      "variants": ["pencil", "apple", "backpack", "globe", "book stack", "school bus", "chalkboard", "ruler", "crayon", "graduation cap"],
+      "etsy_tags": ["school clipart", "teacher png", "education clipart", "back to school", "classroom design", "school supplies", "teacher resources", "educational illustration", "school elements", "learning", "student clipart", "academic", "classroom decor"],
+      "price_range": "$3.99-$5.99",
+      "bundle_size": 30
+    },
+    {
+      "id": "wedding-elegant",
+      "name": "Wedding Elegant",
+      "description": "Elegant wedding and romance elements",
+      "prompts": [
+        "elegant wedding {element} clipart, gold and blush, transparent background, luxury illustration, romantic",
+        "wedding {element} watercolor clipart, soft pink and gold, transparent background, bridal design",
+        "romantic {element} illustration, wedding clipart, transparent background, elegant, fine art style"
+      ],
+      "variants": ["wedding rings", "rose bouquet", "champagne glasses", "wedding cake", "dove pair", "love letter", "floral arch", "bridal shoes", "wedding bells", "heart monogram frame"],
+      "etsy_tags": ["wedding clipart", "bridal png", "elegant wedding", "wedding invitation", "romantic clipart", "gold wedding", "wedding elements", "bride clipart", "wedding design", "marriage", "engagement", "wedding decor", "luxury wedding"],
+      "price_range": "$5.99-$9.99",
+      "bundle_size": 25
+    }
+  ]
+}
